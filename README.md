@@ -40,6 +40,18 @@ An OpenAI-compatible FastAPI gateway for several providers, with failover, circu
 
 A DeepSeek Harness plugin for resuming recoverable failures and stopping repeated turns. It includes retry limits and a human veto because automatic recovery should still have a clear stop condition.
 
+#### [dsh-prompt-enhancer](https://github.com/shu0819-sjy/dsh-prompt-enhancer)
+
+[![CI](https://github.com/shu0819-sjy/dsh-prompt-enhancer/actions/workflows/ci.yml/badge.svg)](https://github.com/shu0819-sjy/dsh-prompt-enhancer/actions/workflows/ci.yml)
+
+A DeepSeek Harness plugin adding one-click prompt enhancement and voice recognition for the composer. Built to keep rough drafts quick to refine without leaving the editor.
+
+#### [multi-agent-healthcheck](https://github.com/shu0819-sjy/multi-agent-healthcheck)
+
+[![CI](https://github.com/shu0819-sjy/multi-agent-healthcheck/actions/workflows/ci.yml/badge.svg)](https://github.com/shu0819-sjy/multi-agent-healthcheck/actions/workflows/ci.yml)
+
+A zero-token Windows health-check script, Pester 5 test suite, and sanitized debugging postmortems for running multiple AI coding CLIs side by side. It checks CLI probes, SHA-256 config drift, and junction integrity before spending tokens on debugging.
+
 ### From-scratch builds
 
 #### [mini-rag-from-scratch](https://github.com/shu0819-sjy/mini-rag-from-scratch)
